@@ -1,4 +1,27 @@
 /** @type {import('next').NextConfig} */
-const nextConfig = {};
+const nextConfig = {
+     reactStrictMode: true, 
+  swcMinify: true,      
+  images: {
+    remotePatterns: [{
+        protocol: 'https',
+        hostname: 'images.pexels.com',
+    }
+,  {
+        protocol: 'https',
+        hostname: 'lh3.googleusercontent.com',
+      },
+
+      {
+        protocol: 'https',
+        hostname: 'www.google.com',
+      },
+       {
+        protocol: 'https',
+        hostname: 'via.placeholder.com', // ✅ Add this!
+      },
+], 
+  },
+};
 
 export default nextConfig;

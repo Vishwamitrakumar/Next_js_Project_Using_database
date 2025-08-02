@@ -1,10 +1,12 @@
 import Image from "next/image";
+import Signup_page from "./Signup_page/page";
+export default function Page() {
 
-export default function Home() {
+
   return (
-    
+
     <>
-    
+    <Signup_page />
     </>
   );
 }
